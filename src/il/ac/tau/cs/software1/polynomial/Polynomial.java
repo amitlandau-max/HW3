@@ -122,8 +122,11 @@ public class Polynomial {
 	 * @post: this polynomial is not changed
 	 */
 	public Polynomial getFirstDerivation() {
-		// TODO (Question 5): implement
-		return null;
+		Polynomial result = new Polynomial();
+		for (int i = 1; i <= this.getDegree(); i++) {
+			result.setCoefficient(i - 1, this.getCoefficient(i) * i);
+		}
+		return result;
 	}
 
 	/*
